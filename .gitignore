@@ -1,0 +1,29 @@
+# Local Android Studio and Gradle state
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+local.properties
+*.iml
+*.hprof
+.DS_Store
+
+# Distribution artifacts and signing credentials
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Local watchlist and history exports
+portfolio.json
+portfolio.json.*
